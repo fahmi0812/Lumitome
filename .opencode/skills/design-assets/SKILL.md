@@ -184,6 +184,7 @@ untuk diagram-as-code yang bisa di-commit.
 | Instalasi (npm/CLI) | `external-tools` |
 | Penilaian visual, anti-slop, arah artistik | `design-taste-frontend`, `impeccable`, `hallmark` |
 | Rebuild deterministik dari desain Figcraft | `figcraft` (MCP, off by default) |
+| Capture elemen/halaman web live jadi layer `.fig` editable di FigCraft | `figcraft-snapshot` (ekstensi browser) |
 | Loop perbaiki desain berulang (render → gate → kritik) | `loopdesign` |
 | Token + spesifikasi komponen + design system proyek | `design-system`, `design` |
 | UI dari gambar referensi | `stitch-ui` |

@@ -89,13 +89,13 @@ Aturan install:
 Sumber kebenaran: `docs/mcp.md` di `storytold/figcraft` (4.328 baris — jangan disalin ke sini; baca bila butuh daftar tool lengkap). Ringkasnya:
 
 - **Triage:** MCP stdio first-party (`crates/mcp`, `figcraft-mcp`). Bukan artifact-only.
-- **Install (Linux):** rilis v0.16.0 → `FigCraft.AppImage` (jadikan executable). CLI-nya terbungkus di AppImage: `FigCraft.AppImage cli <args>` sama dengan `figcraft-cli <args>`. Windows: portable `.zip` (`.msi` oleh user). Verifikasi: `FigCraft.AppImage cli --version` (atau `figcraft-cli --version` bila di PATH).
+- **Install (Linux):** rilis v0.18.1 → `FigCraft.AppImage` (jadikan executable). CLI-nya terbungkus di AppImage: `FigCraft.AppImage cli <args>` sama dengan `figcraft-cli <args>`. Windows: portable `.zip` (`.msi` oleh user). Verifikasi: `FigCraft.AppImage cli --version` (atau `figcraft-cli --version` bila di PATH).
 - **Dua mode MCP:**
   - Headless: `figcraft-cli mcp` — engine di dalam proses, satu dokumen kosong, tanpa jendela, renderer CPU. Untuk kerja batch.
   - Attach: jalankan aplikasi dengan `figcraft --control 7979`, lalu `figcraft-cli mcp --attach 7979` — user melihat tiap perubahan langsung di kanvas (avatar agent muncul di baris orang, outline di layer yang diubah). Untuk kerja yang mau ditonton.
 - **Confinement (wajib):** headless pakai `--automation-read-root <dir> --automation-write-root <dir>` — di Lumitome, isi keduanya dengan folder sesi (workspace). Tanpa flag, server tidak terkurung dan bisa menyentuh file di luar workspace. Mode attach tidak menerima flag ini — kurung dari sisi aplikasi (`figcraft --control 7979 --automation-read-root DIR --automation-write-root DIR`).
 - **Konvensi yang harus diingat:** koordinat = page unit (1 unit = 1 px pada zoom 100%), x ke kanan, y ke bawah; `create_node`/`set_properties` pakai x/y relatif terhadap parent frame; anak auto-layout diatur lewat `layout`/`gap`/`padding`/`mainAlign`/`crossAlign`/`sizingH`/`sizingV`, bukan x/y.
-- **Daftarkan:** entri `figcraft` di `mcp-sectors.json` (media, disabled, pin v0.16.0) + blok opt-in di `lumitome.mjs` + baris `docs/MCP.md` + `npm run policy`. Nyalakan: `LUMI_MCP=<default>,figcraft`, restart service.
+- **Daftarkan:** entri `figcraft` di `mcp-sectors.json` (media, disabled, pin v0.18.1) + blok opt-in di `lumitome.mjs` + baris `docs/MCP.md` + `npm run policy`. Nyalakan: `LUMI_MCP=<default>,figcraft`, restart service. Untuk capture elemen/halaman web live menjadi layer `.fig` editable ke FigCraft, lihat skill `figcraft-snapshot` (ekstensi browser, bukan MCP).
 - **Pendaftaran sudah ada di repo** (sejak v0.3.20) — yang tersisa buat user baru: install AppImage/CLI-nya, lalu nyalakan via `LUMI_MCP`.
 
 ## Efisiensi — aturan yang tidak boleh dilanggar

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.5 — Add figcraft-snapshot skill (v0.4.0) and sync Figcraft references
+
+- **Skill aktif baru `figcraft-snapshot` (`.opencode/skills/figcraft-snapshot/SKILL.md`, sektor `coding`, MIT, pin `joaosantos99/figcraft-snapshot` SHA `3bdba10a7044697d324267e741071b24ce7bc8c5`):** panduan operasional ekstensi browser lokal FigCraft Snapshot `v0.4.0` (Chrome Web Store / zip Chrome MV3 & Firefox dengan SHA-256 terpin, pintasan picker & scroll lazy-load, otomasi Playwright + format clipboard `.fig`, serta batasan yang diketahui dan batas tegas bahwa ini ekstensi browser lokal, bukan server MCP/CLI).
+- **Sinkronisasi rujukan silang & pin Figcraft:** menambah rujukan delegasi ke `figcraft-snapshot` di `.opencode/skills/loopdesign/SKILL.md`, `.opencode/skills/design-assets/SKILL.md`, dan `.opencode/skills/external-tools/SKILL.md`, sekaligus menyelaraskan pin MCP Figcraft di `external-tools` (`v0.16.0` → `v0.18.1`, sinkron dengan `router/mcp-sectors.json` dan `docs/MCP.md`).
+- **Regenerasi registry, indeks, katalog, policy & tes:** memperbarui `router/skills-registry.json` (`932` skill, `766` aktif ter-route / `158` folder aktif), `router/skills-index.md`, `docs/SKILLS-CATALOG.md`, dan `.opencode/agents/sectors/coding.md`, serta menambah uji routing `figcraft-snapshot` di `tests/suite-routing.mjs` (beserta pembaruan hitungan `766` / `932` di `tests/suite-routing.mjs` dan `tests/suite-sync.mjs`).
+
 ## 0.4.4 — Autonomy mode (LUMI_AUTONOMY=full), watchdog shell tracking, eval segment guard, gh/git bridge & timeout defaults
 
 - **Mode otonom penuh opt-in (`LUMI_AUTONOMY=full`):** mengizinkan push branch non-main, `gh pr create`, `gh pr merge --auto`, `gh release create`, MCP GitHub (`github_*`, dengan `github_delete_*` tetap `deny` dan `github_merge_*` tetap `ask`), serta MCP browser (`playwright_*`, `chromedev_*`, `chrome-devtools*`, `browser-act*`) tanpa konfirmasi; flag `--no-auto` / `LUMI_AUTO_MODE=0` tetap menang dan menonaktifkan `autonomyFull` di wrapper, `buildFinalConfig`, maupun plugin guard (`lumitome/lib/build-config.mjs`, `lumitome/bin/lumitome.mjs`, `lumitome/lib/auto-mode.mjs`, `lumitome/config/plugins/lumitome-guard.ts`).

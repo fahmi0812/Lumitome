@@ -124,6 +124,7 @@ permissions:
   - { action: "skill", resource: "executing-plans", effect: allow }
   - { action: "skill", resource: "external-tools", effect: allow }
   - { action: "skill", resource: "fal-assets", effect: allow }
+  - { action: "skill", resource: "figcraft-snapshot", effect: allow }
   - { action: "skill", resource: "find-animation-opportunities", effect: allow }
   - { action: "skill", resource: "finishing-a-development-branch", effect: allow }
   - { action: "skill", resource: "floorplan", effect: allow }
