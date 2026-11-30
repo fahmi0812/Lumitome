@@ -1096,6 +1096,23 @@
       "original_name": "external-tools"
     },
     {
+      "id": "figcraft-snapshot",
+      "name": "figcraft-snapshot",
+      "sektor": "coding",
+      "description": "Tangkap elemen atau halaman web live jadi layer .fig editable (auto layout flex/grid, teks, vektor SVG, gambar) untuk di-paste ke FigCraft memakai ekstensi browser FigCraft Snapshot (v0.4.0). Use for figcraft snapshot, capture web ke figcraft, html to figcraft, salin elemen web.",
+      "triggers": [],
+      "champion": false,
+      "fallback": null,
+      "cost": "low",
+      "requires_consent": false,
+      "pack": "",
+      "src": "joaosantos99/figcraft-snapshot",
+      "sha": "3bdba10a7044697d324267e741071b24ce7bc8c5",
+      "license": "MIT",
+      "original_id": "lumitome__figcraft-snapshot",
+      "original_name": "figcraft-snapshot"
+    },
+    {
       "id": "figure-it-out",
       "name": "figure-it-out",
       "sektor": "riset",

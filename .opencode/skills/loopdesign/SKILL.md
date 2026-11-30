@@ -400,6 +400,7 @@ default N = 3.
 | Komponen jadi, aset desain, token, inspirasi | `design-assets` |
 | Instalasi tool/CLI (npm, Figcraft, playwright) | `external-tools` |
 | Rebuild deterministik dari desain Figcraft | `figcraft` (MCP, off by default, `LUMI_MCP=...,figcraft`) |
+| Capture elemen/halaman web live jadi layer `.fig` editable di FigCraft | `figcraft-snapshot` (ekstensi browser, bukan MCP) |
 | Kualitas visual, anti-slop, arah artistik | `design-taste-frontend`, `impeccable`, `hallmark` |
 | Motion / simulasi interaktif | `motion-design`, `web-sims` |
 | Screenshot + inspeksi browser | `design-taste-frontend/scripts/inspect.mjs` |

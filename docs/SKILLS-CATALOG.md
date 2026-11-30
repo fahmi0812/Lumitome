@@ -2,7 +2,7 @@
 
 <!-- File ini dibangkitkan oleh scripts/gen-catalog.mjs dari router/skills-registry.json. Jangan edit manual: jalankan `npm run skills:catalog`. -->
 
-Total 931 skill di registry. 765 bisa di-route; 166 (pack red-team) disabled.
+Total 932 skill di registry. 766 bisa di-route; 166 (pack red-team) disabled.
 
 Folder skill aktif ada di `.opencode/skills/`, skill pack di `packs/<pack>/skills/`. Keduanya satu korpus yang di-route lewat `skill_search` (lihat [`ROUTING.md`](ROUTING.md)). Lisensi dan atribusi per sumber: [`NOTICE.md`](../NOTICE.md).
 
@@ -10,7 +10,7 @@ Folder skill aktif ada di `.opencode/skills/`, skill pack di `packs/<pack>/skill
 
 | pack | skill | sektor |
 |---|---|---|
-| (folder aktif) | 157 | coding 95, finance 4, media 5, penulisan 14, riset 5, security 34 |
+| (folder aktif) | 158 | coding 96, finance 4, media 5, penulisan 14, riset 5, security 34 |
 | `3d` | 96 | media 96 |
 | `cad` | 30 | coding 30 |
 | `career-extra` | 2 | penulisan 2 |
@@ -88,6 +88,7 @@ Kolom sumber, SHA, dan lisensi kosong (—) bila frontmatter skill pack tidak me
 | `evidence-hygiene` | elementalsouls/Claude-BugHunter | `8ac4242ee0a1` | MIT | security | active | — | `elementalsouls-Claude-BugHunter__evidence-hygiene` |
 | `executing-plans` | obra/superpowers | `22f0b463e7a5` | MIT | coding | active | — | `obra-superpowers__executing-plans` |
 | `external-tools` | fahmi0812/Lumitome | `7bb93b989d5f` | MIT | coding | active | — | `lumitome__external-tools` |
+| `figcraft-snapshot` | joaosantos99/figcraft-snapshot | `3bdba10a7044` | MIT | coding | active | — | `lumitome__figcraft-snapshot` |
 | `figure-it-out` | cursor/plugins | `236e5481d05c` | MIT | riset | active | — | `cursor-plugins__figure-it-out` |
 | `finishing-a-development-branch` | obra/superpowers | `22f0b463e7a5` | MIT | coding | active | — | `obra-superpowers__finishing-a-development-branch` |
 | `floorplan` | haydenschmitty/floorplan | `5e3eaac96397` | MIT | coding | active | — | `haydenschmitty-floorplan__floorplan` |

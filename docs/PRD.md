@@ -4,7 +4,7 @@
 
 ## Latar
 Lumitome: asisten coding terminal di atas OpenCode v2.4.2 (`engine-2.4.2-lumi.1`, non-invasif, hanya patch logo; tetap kompatibel dengan binary 2.3.0 terpasang sebelum `lumitome upgrade` via deteksi versi aktual). Model hanya via 9router; tanpa LiteLLM / proxy lain. Satu registry
-931 skill (765 bisa ter-route; 166 pack red-team tetap disabled), routing
+932 skill (766 bisa ter-route; 166 pack red-team tetap disabled), routing
 2 lapis + lazy-load.
 
 ## Tujuan
